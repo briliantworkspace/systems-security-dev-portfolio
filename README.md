@@ -1,18 +1,15 @@
 # Systems, Security & Development Portfolio
 
-Welcome to my engineering portfolio. This repository showcases hands-on labs, security assessments, cloud infrastructure deployments, and full-stack software prototypes—demonstrating an end-to-end approach to **building functional applications, deploying resilient systems, and securing them against real-world threats.**
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=flat-square&logo=kalilinux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_Administration-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL_%26_Database-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-```mermaid
-flowchart LR
-    Dev["<b>Software Engineering</b><br/>Web Apps • RBAC • SQL"]
-    Sys["<b>Systems & Cloud</b><br/>Docker • Nginx • Linux"]
-    Sec["<b>Security & Audits</b><br/>Vuln Assessment • WAF • Hardening"]
-    AI["<b>AI & Automation</b><br/>LLM Workflows • Python"]
+An end-to-end engineering portfolio documenting hands-on vulnerability assessments, containerized infrastructure labs, and full-stack software prototypes—demonstrating how to **build functional applications, deploy resilient systems, and secure them against real-world threats.**
 
-    Dev --> Sys --> Sec
-    AI -.-> Dev
-    AI -.-> Sec
-```
+---
 
 ---
 

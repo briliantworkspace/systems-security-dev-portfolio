@@ -1,4 +1,4 @@
-# Systems, Security & Development Portfolio
+# BRILIANT DAHSYAT ANUGRAH
 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=flat-square&logo=kalilinux&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux_Administration-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -7,7 +7,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL_%26_Database-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-Informatics Student at Telkom University Surabaya | Aspiring Security & SOC Analyst | Focusing on Cybersecurity, Cloud Infrastructure & Software Development. **
+Informatics Student at Telkom University Surabaya | Aspiring Security & SOC Analyst | Focusing on Cybersecurity, Cloud Infrastructure & Software Development. 
 
 ---
 

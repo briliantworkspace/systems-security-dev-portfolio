@@ -4,10 +4,14 @@ Welcome to my engineering portfolio. This repository showcases hands-on labs, se
 
 ```mermaid
 flowchart LR
-    A[03. Software Development<br/>Web Apps, RBAC & SQL] --> B[02. Systems & Cloud<br/>Docker, Nginx & Linux]
-    B --> C[01. Security & Audits<br/>Vuln Assessment, WAF & Hardening]
-    D[04. AI & Automation<br/>LLM Workflows & Python] -.-> A
-    D -.-> C
+    Dev["<b>Software Engineering</b><br/>Web Apps • RBAC • SQL"]
+    Sys["<b>Systems & Cloud</b><br/>Docker • Nginx • Linux"]
+    Sec["<b>Security & Audits</b><br/>Vuln Assessment • WAF • Hardening"]
+    AI["<b>AI & Automation</b><br/>LLM Workflows • Python"]
+
+    Dev --> Sys --> Sec
+    AI -.-> Dev
+    AI -.-> Sec
 ```
 
 ---

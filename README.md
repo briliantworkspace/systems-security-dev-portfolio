@@ -7,7 +7,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL_%26_Database-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-An end-to-end engineering portfolio documenting hands-on vulnerability assessments, containerized infrastructure labs, and full-stack software prototypes—demonstrating how to **build functional applications, deploy resilient systems, and secure them against real-world threats.**
+Informatics Student at Telkom University Surabaya | Aspiring Security & SOC Analyst | Focusing on Cybersecurity, Cloud Infrastructure & Software Development. **
 
 ---
 
